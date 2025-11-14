@@ -1,0 +1,4 @@
+openai==2.7.2
+aiogram==2.25.1
+fastapi
+uvicorn
